@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="squircleClipOff">
+      <rect x="14" y="14" width="228" height="228" rx="54"/>
+    </clipPath>
+    <linearGradient id="bgOff" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16181D"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </linearGradient>
+    <linearGradient id="waveBackOff" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#272B36"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="waveFrontOff" x1="0%" y1="80%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#3B4252"/>
+      <stop offset="100%" stop-color="#7B8499"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Muted squircle base -->
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="url(#bgOff)"/>
+
+  <!-- Dimmed monochrome waves (identical parallel curves) -->
+  <g clip-path="url(#squircleClipOff)">
+    <path d="M 0 152 C 64 98, 134 172, 200 108 C 226 84, 244 74, 256 70 L 256 256 L 0 256 Z" fill="url(#waveBackOff)" fill-opacity="0.55"/>
+    <path d="M 0 186 C 64 132, 134 206, 200 142 C 226 118, 244 108, 256 104 L 256 256 L 0 256 Z" fill="url(#waveFrontOff)" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Outer rim -->
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="none" stroke="#323744" stroke-width="6"/>
+</svg>

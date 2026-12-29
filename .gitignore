@@ -1,0 +1,15 @@
+# Antigravity context files (never commit)
+ANTIGRAVITY_CONTEXT.md
+ANTIGRAVITY_PROMPT.txt
+
+# Build outputs & binaries
+build/
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+.vs/
+CMakeUserPresets.json
