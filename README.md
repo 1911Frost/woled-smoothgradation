@@ -59,3 +59,8 @@ Because the overlay uses `WDA_EXCLUDEFROMCAPTURE` to prevent Desktop Duplication
 
 ## Changelog
 See [CHANGELOG.md](CHANGELOG.md) for the full version history.
+
+---
+
+## License
+Licensed under the [MIT License](LICENSE).
